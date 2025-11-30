@@ -1,0 +1,64 @@
+.headerwrapper{
+    box-shadow: 0px 3px 5px grey;
+}
+.Header{
+    text-align:right;
+    height: 50px;
+    
+    display: flex;
+    justify-content: end;
+    align-items:right;
+    flex-direction: row-reverse;
+    
+}
+.Header ul{
+    display: flex;
+    justify-content: end;
+    flex-direction: row-reverse;
+    padding-left: 40px;
+}
+.Header ul li{
+    margin-left: 30px;
+    cursor: pointer;
+}
+
+/* Mobile-first: hide full nav, show menu button */
+.menuBtn{
+  display: block;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 8px;
+}
+
+.navList{
+  display: none; /* hidden on mobile by default */
+  position: absolute;
+  top: 60px;
+  right: 0;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border-radius: 6px;
+  flex-direction: column;
+  min-width: 160px;
+  z-index: 50;
+}
+.navList.open{
+  display: flex;
+}
+.navList li{
+  padding: 10px 16px;
+  border-bottom: 1px solid #eee;
+  text-align: right;
+}
+.navList li:last-child{ border-bottom: none; }
+
+/* Desktop and tablet: show nav inline and hide menu button */
+@media (min-width: 769px){
+  .menuBtn{ display: none; }
+  .navList{ position: static; display: flex; flex-direction: row-reverse; background: transparent; box-shadow: none; min-width: auto; }
+  .navList li{ padding: 0 12px; border: none; }
+  .Header{ justify-content: end; }
+  .Header ul{ padding-left: 40px; display: flex; }
+}

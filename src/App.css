@@ -1,0 +1,40 @@
+/* App.css */
+.contaner {
+  display: flex;
+  flex-direction: column;
+  align-items:end;
+  padding: 20px 60px;
+}
+
+.article {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* برای تبلت */
+@media (max-width: 768px) {
+  .contaner {
+    padding: 15px;
+  }
+  
+  .article {
+    gap: 15px;
+  }
+}
+
+/* برای موبایل */
+@media (max-width: 480px) {
+  .contaner {
+    padding: 10px;
+  }
+  
+  .article {
+    gap: 70px;
+    flex-direction: column;
+    align-items: center;
+  }
+}
